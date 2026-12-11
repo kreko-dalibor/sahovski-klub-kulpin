@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Šahovski klub Kulpin - Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">Šahovski klub KULPIN</a></div>
+        <input type="checkbox" id="meni-dugme">
+        <label for="meni-dugme" class="hamburger">&#9776;</label>
+        <nav>
+            <a href="index.html">Početna</a>
+            <a href="turniri.html">Turniri i tabela</a>
+            <a href="kontakt.html" class="aktivan">Kontakt</a>
+        </nav>
+    </header>
+
+    <main class="kontejner">
+        <h2>Prijavi se u klub</h2>
+        <p>Popunite formu ispod ukoliko želite da postanete član ili da se prijavite za naredni turnir.</p>
+
+        <div class="kontakt-raspored">
+            <form class="kontakt-forma">
+                <label for="ime">Ime i prezime:</label>
+                <input type="text" id="ime" name="ime" required>
+
+                <label for="email">Vaša e-mail adresa:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="kategorija">Šahovska kategorija:</label>
+                <select id="kategorija" name="kategorija">
+                    <option value="pocetnik">Početnik</option>
+                    <option value="rekreativac">Rekreativac</option>
+                    <option value="kategorisani">Kategorisani igrač</option>
+                </select>
+
+                <label for="poruka">Poruka:</label>
+                <textarea id="poruka" name="poruka" rows="4" required></textarea>
+
+                <button type="submit" class="dugme">Pošalji prijavu</button>
+            </form>
+
+            <div class="kontakt-info">
+                <h3>Gde se nalazimo</h3>
+                <p><strong>Adresa:</strong> Maršala Tita bb, 21472 Kulpin</p>
+                <p><strong>Radno vreme kluba:</strong> Utorak i četvrtak od 18:00 do 21:00</p>
+                <p><strong>Vikend turniri:</strong> Subotom od 10:00 časova</p>
+                <p><strong>Telefon:</strong> 021 / 786 - 123</p>
+                <p><strong>E-mail:</strong> info@skkulpin.rs</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Šahovski klub Kulpin &copy; 2026</p>
+    </footer>
+</body>
+</html>
